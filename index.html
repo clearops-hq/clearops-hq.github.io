@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ClearOps HQ — Zero-Upload IT, Security &amp; Audit Toolkits</title>
+<meta name="description" content="Practical, privacy-first browser utilities, read-only PowerShell audit scripts, and compliance readiness kits for IT support, QA, and small MSPs." />
+<style>
+  :root {
+    --bg: #080c12;
+    --card: #111824;
+    --border: #233044;
+    --text: #eef3fa;
+    --muted: #93a4bc;
+    --accent: #38bdf8;
+    --brand: #6366f1;
+    --ok: #22c55e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 48px 20px 72px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 99px;
+    background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.3); color: #86efac;
+    font-size: 12px; font-weight: 700; margin-bottom: 16px;
+  }
+  h1 { font-size: clamp(30px, 4.5vw, 46px); font-weight: 800; letter-spacing: -.03em; line-height: 1.12; margin-bottom: 14px; }
+  .lead { font-size: 16.5px; color: var(--muted); max-width: 680px; margin-bottom: 36px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 26px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .pill { display: inline-block; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 99px; margin-bottom: 12px; }
+  .p-indigo { background: rgba(99,102,241,.2); color: #c7d2fe; }
+  .p-sky { background: rgba(56,189,248,.16); color: #7dd3fc; }
+  .card h2 { font-size: 21px; margin-bottom: 8px; }
+  .card p { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+  .btn {
+    display: inline-flex; justify-content: center; align-items: center; text-decoration: none;
+    padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 700;
+  }
+  .btn-indigo { background: var(--brand); color: #fff; }
+  .btn-sky { background: var(--accent); color: #071521; }
+  .btn:hover { filter: brightness(1.08); }
+  .pillars {
+    margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;
+  }
+  .p-box { background: #0d131d; border: 1px solid var(--border); border-radius: 12px; padding: 16px; font-size: 13px; color: var(--muted); }
+  .p-box strong { color: #fff; display: block; margin-bottom: 4px; }
+  footer {
+    margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  footer a { color: #94a3b8; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">● ClearOps HQ · Independent IT &amp; Security Toolkits</div>
+  <h1>Boring IT &amp; Security Ops, Built Zero-Upload &amp; Read-Only.</h1>
+  <p class="lead">Lightweight browser utilities, read-only PowerShell audit exporters, and compliance readiness kits crafted from real enterprise IT support and incident management workflows.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <span class="pill p-indigo">FREE WEB UTILITY · MIT OPEN SOURCE</span>
+        <h2>CleanHAR</h2>
+        <p>100% client-side HAR sanitizer, Working vs. Broken HAR Diff tool, and HTTP/proxy root-cause inspector. Strips cookies, Bearer tokens, JWTs, SAML, and PII strictly in browser RAM — zero server uploads.</p>
+      </div>
+      <a class="btn btn-indigo" href="https://clearops-hq.github.io/cleanhar/">Launch CleanHAR →</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <span class="pill p-sky">B2B TOOLKIT · FREE 20-POINT CHECKLIST</span>
+        <h2>Cyber Insurance Readiness Kit</h2>
+        <p>Stop guessing "Yes/No" on Coalition, Chubb, and Travelers renewal questionnaires. Includes a 60s risk check, free 20-point evidence CSV, read-only M365 MFA audit script, and NIST 800-61 IR playbook.</p>
+      </div>
+      <a class="btn btn-sky" href="https://clearops-hq.github.io/cyber-insurance-kit/">Open Readiness Kit →</a>
+    </div>
+  </div>
+
+  <div class="pillars">
+    <div class="p-box"><strong>🔒 Zero-Upload Privacy</strong>Browser tools run locally in RAM. Your logs and credentials never touch our servers.</div>
+    <div class="p-box"><strong>⚙️ Strictly Read-Only Scripts</strong>All PowerShell audit exporters use Read.All scopes only and never modify production tenants.</div>
+    <div class="p-box"><strong>📄 Built for Real Ops</strong>Designed from enterprise Active Directory, M365, HAR log, and Critical Incident workflows.</div>
+  </div>
+
+  <footer>
+    <div>© 2026 ClearOps HQ · Provided "AS IS" for informational &amp; IT operational use only (not legal or insurance advice).</div>
+    <div><a href="https://github.com/clearops-hq">GitHub (@clearops-hq)</a> · <a href="mailto:hello.clearopshq@gmail.com">hello.clearopshq@gmail.com</a></div>
+  </footer>
+</div>
+</body>
+</html>
