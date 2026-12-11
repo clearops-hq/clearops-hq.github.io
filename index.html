@@ -176,11 +176,11 @@
   .sec-sub { font-size: 15px; color: var(--muted); max-width: 620px; }
 
   /* PRODUCT SHOWCASE CARDS WITH LIVE CODE/UI PREVIEWS */
-  .prod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; }
+  .prod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 22px; }
   .prod-card {
     background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
     padding: 26px; display: flex; flex-direction: column; justify-content: space-between;
-    transition: border-color .2s, transform .2s;
+    transition: border-color .2s, transform .2s; min-width: 0;
   }
   .prod-card:hover { border-color: var(--border-hi); transform: translateY(-2px); }
   .prod-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 10px; }
@@ -194,11 +194,20 @@
   /* Realistic mini-UI preview inside each product card */
   .mini-ui {
     background: #070a10; border: 1px solid var(--border); border-radius: 12px;
-    padding: 14px; margin-bottom: 20px; font-size: 12px;
+    padding: 14px; margin-bottom: 20px; font-size: 12px; overflow-x: auto; max-width: 100%;
   }
-  .mini-bar { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,.06); color: var(--dim); font-size: 11px; }
-  .wdot { width: 8px; height: 8px; border-radius: 99px; background: #334155; }
-  .term-line { font-family: "JetBrains Mono", monospace; font-size: 11.5px; line-height: 1.6; color: #cbd5e1; }
+  .mini-bar { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,.06); color: var(--dim); font-size: 11px; white-space: nowrap; }
+  .wdot { width: 8px; height: 8px; border-radius: 99px; background: #334155; flex-shrink: 0; }
+  .term-line { font-family: "JetBrains Mono", monospace; font-size: 11.5px; line-height: 1.6; color: #cbd5e1; word-break: break-word; }
+
+  @media (max-width: 560px) {
+    .container { padding: 0 16px; }
+    .nav { padding: 12px 16px; }
+    .hero { padding: 48px 0 32px; }
+    section { padding: 38px 0; }
+    .prod-card, .cmp-box, .cta-banner { padding: 20px 18px; }
+    .hero-cta .btn, .card-actions .btn { width: 100%; }
+  }
   .c-ok { color: var(--ok); }
   .c-warn { color: var(--warn); }
   .c-err { color: var(--danger); }
